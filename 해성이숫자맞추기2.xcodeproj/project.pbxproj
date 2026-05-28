@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		FAEE075B2DF05EE000466B17 /* FindNumberNew.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FindNumberNew.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAEE075B2DF05EE000466B17 /* 해성이숫자맞추기2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "해성이숫자맞추기2.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -40,7 +40,7 @@
 		FAEE075C2DF05EE000466B17 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				FAEE075B2DF05EE000466B17 /* FindNumberNew.app */,
+				FAEE075B2DF05EE000466B17 /* 해성이숫자맞추기2.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		FAEE075A2DF05EE000466B17 /* FindNumberNew */ = {
+		FAEE075A2DF05EE000466B17 /* 해성이숫자맞추기2 */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = FAEE07672DF05EE100466B17 /* Build configuration list for PBXNativeTarget "FindNumberNew" */;
+			buildConfigurationList = FAEE07672DF05EE100466B17 /* Build configuration list for PBXNativeTarget "해성이숫자맞추기2" */;
 			buildPhases = (
 				FAEE07572DF05EE000466B17 /* Sources */,
 				FAEE07582DF05EE000466B17 /* Frameworks */,
@@ -63,11 +63,11 @@
 			fileSystemSynchronizedGroups = (
 				FAEE075D2DF05EE000466B17 /* FindNumberNew */,
 			);
-			name = FindNumberNew;
+			name = "해성이숫자맞추기2";
 			packageProductDependencies = (
 			);
 			productName = FindNumberNew;
-			productReference = FAEE075B2DF05EE000466B17 /* FindNumberNew.app */;
+			productReference = FAEE075B2DF05EE000466B17 /* 해성이숫자맞추기2.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = FAEE07562DF05EE000466B17 /* Build configuration list for PBXProject "FindNumberNew" */;
+			buildConfigurationList = FAEE07562DF05EE000466B17 /* Build configuration list for PBXProject "해성이숫자맞추기2" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				FAEE075A2DF05EE000466B17 /* FindNumberNew */,
+				FAEE075A2DF05EE000466B17 /* 해성이숫자맞추기2 */,
 			);
 		};
 /* End PBXProject section */
@@ -263,7 +263,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.5;
@@ -302,7 +302,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.5;
@@ -322,7 +322,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		FAEE07562DF05EE000466B17 /* Build configuration list for PBXProject "FindNumberNew" */ = {
+		FAEE07562DF05EE000466B17 /* Build configuration list for PBXProject "해성이숫자맞추기2" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				FAEE07652DF05EE100466B17 /* Debug */,
@@ -331,7 +331,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		FAEE07672DF05EE100466B17 /* Build configuration list for PBXNativeTarget "FindNumberNew" */ = {
+		FAEE07672DF05EE100466B17 /* Build configuration list for PBXNativeTarget "해성이숫자맞추기2" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				FAEE07682DF05EE100466B17 /* Debug */,
